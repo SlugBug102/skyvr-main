@@ -5,4 +5,4 @@ VR_Model_Customization_GUI = game:GetObjects("rbxassetid://93922799482853")[1]
 VR_Model_Customization_GUI.Parent = game.CoreGui
 
 loadstring(game:HttpGet(
-"https://raw.githubusercontent.com/SlugBug102/skyvr-main/refs/heads/main/VRCustomizationMain.lua"))()
+    "https://raw.githubusercontent.com/SlugBug102/cumVR/refs/heads/main/VRCustomizationMain.lua"))()

@@ -523,7 +523,7 @@ MainFrame.Export.MouseButton1Click:Connect(function()
         configs.toyhats.rightarm ..
         '", -- default is "" or nil\n	vccompatibility = false, --sets your death position to where your vr rig is\n}\ngetgenv().skyVRversion = \'' ..
         skyvrversion ..
-        '\'\nloadstring(game:HttpGet(\'https://raw.githubusercontent.com/SlugBug102/skyvr-main/refs/heads/main/SkyVR.lua\'))();'
+        '\'\nloadstring(game:HttpGet(\'https://raw.githubusercontent.com/SlugBug102/cumVR/refs/heads/main/SkyVR.lua\'))();'
 
     Export.Visible = true
     Export.Script.Text = generatedScript

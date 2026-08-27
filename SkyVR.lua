@@ -111,7 +111,7 @@ end
 t:TweenSize(UDim2.new(1, 0, 1, 0), nil, Enum.EasingStyle.Linear, 0.1)
 wait(0.06)
 if getgenv().HATDROP and not getgenv().fullbody then
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/SlugBug102/skyvr-main/refs/heads/main/SkyVRHatdrop.lua"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/SlugBug102/cumVR/refs/heads/main/SkyVRHatdrop.lua"))()
     TextLabel.Text = "Ready!"
     task.delay(5, function()
         loader:Destroy()
@@ -119,7 +119,7 @@ if getgenv().HATDROP and not getgenv().fullbody then
     return
 end
 if getgenv().fullbody then
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/presidentanvil/skyvr/main/SkyVRFullbody.lua"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/SlugBug102/cumVR/refs/heads/main/SkyVRFullbody.lua"))()
     TextLabel.Text = "Ready!"
     task.delay(5, function()
         loader:Destroy()
@@ -178,7 +178,7 @@ end
 
 function filterMeshID(id)
     return (string.find(id, 'assetdelivery') ~= nil and string.match(string.sub(id, 37, #id), "%d+")) or
-    string.match(id, "%d+")
+        string.match(id, "%d+")
 end
 
 function findMeshID(id)
@@ -301,13 +301,13 @@ input.UserCFrameChanged:connect(function(part, move)
                 -10) * CFrame.Angles(math.rad(180), 0, math.rad(180))
         elseif part == Enum.UserCFrame.LeftHand then
             lefthandpart.CFrame = cam.CFrame *
-            (CFrame.new(move.p * (cam.HeadScale - 1)) * move * CFrame.Angles(math.rad(global.options.lefthandrotoffset.X), math.rad(global.options.lefthandrotoffset.Y), math.rad(global.options.lefthandrotoffset.Z)))
+                (CFrame.new(move.p * (cam.HeadScale - 1)) * move * CFrame.Angles(math.rad(global.options.lefthandrotoffset.X), math.rad(global.options.lefthandrotoffset.Y), math.rad(global.options.lefthandrotoffset.Z)))
             if lefttoyenable then
                 lefttoypart.CFrame = lefthandpart.CFrame * ltoypos
             end
         elseif part == Enum.UserCFrame.RightHand then
             righthandpart.CFrame = cam.CFrame *
-            (CFrame.new(move.p * (cam.HeadScale - 1)) * move * CFrame.Angles(math.rad(global.options.righthandrotoffset.X), math.rad(global.options.righthandrotoffset.Y), math.rad(global.options.righthandrotoffset.Z)))
+                (CFrame.new(move.p * (cam.HeadScale - 1)) * move * CFrame.Angles(math.rad(global.options.righthandrotoffset.X), math.rad(global.options.righthandrotoffset.Y), math.rad(global.options.righthandrotoffset.Z)))
             if righttoyenable then
                 righttoypart.CFrame = righthandpart.CFrame * rtoypos
             end
@@ -348,8 +348,8 @@ game:GetService("RunService").RenderStepped:connect(function()
     -- righthandpart.CFrame*CFrame.Angles(-math.rad(global.options.righthandrotoffset.X),-math.rad(global.options.righthandrotoffset.Y),math.rad(180-global.options.righthandrotoffset.X))
     if R1down then
         cam.CFrame = cam.CFrame:Lerp(
-        cam.CoordinateFrame +
-        (righthandpart.CFrame * CFrame.Angles(math.rad(global.options.controllerRotationOffset.X - global.options.righthandrotoffset.X), math.rad(global.options.controllerRotationOffset.Y - global.options.righthandrotoffset.Y), math.rad(global.options.controllerRotationOffset.Z - global.options.righthandrotoffset.Z)))
-        .LookVector * cam.HeadScale / 2, 0.5)
+            cam.CoordinateFrame +
+            (righthandpart.CFrame * CFrame.Angles(math.rad(global.options.controllerRotationOffset.X - global.options.righthandrotoffset.X), math.rad(global.options.controllerRotationOffset.Y - global.options.righthandrotoffset.Y), math.rad(global.options.controllerRotationOffset.Z - global.options.righthandrotoffset.Z)))
+            .LookVector * cam.HeadScale / 2, 0.5)
     end
 end)
