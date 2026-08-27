@@ -1,6 +1,6 @@
-# this is not mine all credits go to the developers i just cloned because if it goes down it'd be nice to keep it
+#this is not mine btw just keeping it updated
 
-made with <3, by presidentanvil 
+almost everything made by presidentanvil 
 
 ```lua
 -- DO NOT RUN THIS IN VR MODE
